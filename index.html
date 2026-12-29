@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#203d58"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>A Year of Hope 2027</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="assets/icon-192.png"><link rel="stylesheet" href="style.css">
+<script defer src="passages.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap header-inner"><h1>A Year of <span>Hope</span></h1><p>2027</p></div></header>
+<main class="wrap">
+  <div class="navigation" aria-label="Reading navigation">
+   <button id="readTab" class="tab active" type="button" aria-selected="true">Weekly passage</button>
+   <button id="weeksTab" class="tab" type="button" aria-selected="false">All 52 weeks</button>
+  </div>
+  <section class="progress-panel"><div class="progress-heading"><span id="progressText">0 of 52 read</span><button id="today" type="button" class="link-btn">Go to current week</button></div><progress id="progress" max="52" value="0" aria-label="Passages read"></progress></section>
+  <section id="reading">
+    <label for="weekPicker" class="sr-only">Choose week and dates</label>
+    <select id="weekPicker" aria-label="Choose week and dates"></select>
+    <article class="verse-card">
+      <div class="card-top"><span id="weekLabel"></span><span id="weekStatus" class="status"></span></div>
+      <p id="dateLabel" class="dates"></p>
+      <div id="art" class="art" aria-hidden="true"></div>
+      <blockquote id="verse"></blockquote>
+      <p id="reference" class="reference"></p>
+      <button id="mark" class="mark" type="button">Mark as read</button>
+    </article>
+    <nav class="pager" aria-label="Week navigation"><button id="prev" type="button">← Previous week</button><button id="next" type="button">Next week →</button></nav>
+  </section>
+  <section id="weeks" hidden aria-label="Select a week">
+    <p class="list-note">Select any week to read its passage.</p>
+    <div id="weekList" class="week-list"></div>
+  </section>
+  <footer id="copyright">
+    <p>Verses shared each week of 2026 on Grace Every Monday LIVE with Liz Curtis Higgs</p>
+    <p><a href="https://www.facebook.com/lizcurtishiggs" target="_blank" rel="noopener noreferrer">www.facebook.com/lizcurtishiggs</a></p>
+    <p>Original artwork by Lilly Higg</p>
+    <p class="rights">All Scripture quotations are taken from the Holy Bible, New International Version ®, NIV ®.<br>Copyright © 1973, 1978, 1984, 2011 by Biblica Inc.</p>
+  </footer>
+</main></body>
+</html>
